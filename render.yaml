@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: leitstand-simple-online
+    runtime: static
+    staticPublishPath: ./public
